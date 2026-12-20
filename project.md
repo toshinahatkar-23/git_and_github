@@ -7,3 +7,4 @@ Features:
 - View student records
 - Update student information
 - Delete student records
+- Atendence claculation
